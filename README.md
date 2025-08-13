@@ -42,7 +42,7 @@ This project covers:
 ---
 
 
-### 1. Clone the Repository
+### Clone the Repository
 ```bash
 git clone https://github.com/vs-devan/Student-Depression.git
 cd Student-Depression
