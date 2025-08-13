@@ -1,62 +1,48 @@
-# 🎓 Student Depression Risk Prediction
+# ​ Student Depression Risk Prediction
 
-An end-to-end machine learning project that predicts the risk of depression among students based on academic, lifestyle, and demographic factors.  
-Includes **data cleaning, model comparison, and a deployed Streamlit web application** where users can fill out a survey and instantly receive depression risk predictions.
-
----
-
-## 📌 Project Overview
-This project uses a real-world **Student Depression Dataset** to:
-- Perform **data preprocessing** (handling missing values, encoding categorical variables, feature engineering).
-- Explore correlations between lifestyle/academic factors and depression risk.
-- Train and evaluate **9 different machine learning models**.
-- Select the **best-performing model** and deploy it as an interactive **Streamlit app**.
+An end-to-end machine learning project that predicts the risk of depression among students based on academic, lifestyle, and demographic factors. Includes **data cleaning, model comparison, and a deployed Streamlit web application** where users can fill out a survey and instantly receive depression risk predictions.
 
 ---
 
-## ⚙️ Tech Stack
-- **Programming:** Python  
+##  Dataset
+
+- **Student Depression Dataset**, sourced from Kaggle: [Student Depression Dataset by hopesb](https://www.kaggle.com/datasets/hopesb/student-depression-dataset/data)
+
+---
+
+##  Project Overview
+
+This project covers:
+
+- **Data Preprocessing** – handling missing values, encoding categorical data (one-hot for City), feature engineering, and filtering out low-frequency categories.
+- **Exploratory Data Analysis** – correlation heatmaps and visual exploration of factors contributing to depression risk.
+- **Model Training & Evaluation** – training nine different machine learning models (Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, SVM, KNN, Naïve Bayes, XGBoost, LightGBM), comparing their performance, and selecting the best model.
+- **Model Export** – saving the best model along with its `StandardScaler` and `OneHotEncoder` (for City) via **Joblib**.
+- **Deployment** – building an interactive **Streamlit web app** for real-time depression risk prediction, with full preprocessing workflow replicated.
+
+---
+
+##  Tech Stack
+
+- **Python**  
 - **Libraries:** Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Seaborn, Matplotlib  
 - **Deployment:** Streamlit  
 - **Serialization:** Joblib  
 
 ---
 
-## 🛠 Features
-- **Data Preprocessing:**  
-  - Removed low-frequency cities and outlier age groups.
-  - Converted categorical features into numerical format.
-  - Applied one-hot encoding to the `City` column.
-  - Feature engineering for degree classification and sleep duration.
-- **Model Training:**  
-  - Logistic Regression  
-  - Decision Tree  
-  - Random Forest  
-  - Gradient Boosting  
-  - Support Vector Machine (SVM)  
-  - K-Nearest Neighbors (KNN)  
-  - Naïve Bayes  
-  - XGBoost  
-  - LightGBM  
-- **Evaluation:**  
-  - Accuracy, confusion matrices, correlation heatmaps, and comparison plots.
-- **Deployment:**  
-  - Saved the trained model, scaler, and encoder with Joblib.
-  - Built a Streamlit app for real-time predictions.
+##  Key Features
+
+- **Smart Preprocessing:** Filters rare categories, encodes City via one-hot encoding, generates new features (e.g., sleep duration categories, degree level).
+- **Model Suite:** Implements and evaluates nine classifiers to find the most effective predictor.
+- **Insightful Evaluation:** Uses accuracy scores, confusion matrices, and visual comparisons to choose the best model.
+- **Seamless Deployment:** Integrates model, scaler, and encoder into a Streamlit app with input mapping and prediction display.
+- **Confidence Scores:** App shows both prediction and associated probability to reflect model confidence.
 
 ---
 
-## 📊 Dataset
-- Source: Student Depression Dataset (Kaggle)
-- Target Variable: `Depression` (0 = No Depression, 1 = Depression)
-- Example features:
-  - Gender, Age, Academic Pressure, CGPA, Study Satisfaction, Sleep Duration, Dietary Habits, Suicidal Thoughts, Study Hours, Financial Stress, Family History, Degree, City.
 
----
-
-## 🚀 Running the Project Locally
-
-### 1️⃣ Clone the Repository
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/vs-devan/Student-Depression.git
 cd Student-Depression
